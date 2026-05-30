@@ -1,0 +1,9 @@
+{
+  "name": "MN Creative Media",
+  "description": "Creative Content, AI Video Creation & Video Marketing Solutions for Modern Businesses. Premium agency website featuring video marketing solutions, video editing, event coverage, content strategy, and creative marketing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
